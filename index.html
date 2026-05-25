@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike — Move with Intention</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,200;0,300;1,200;1,300&family=Libre+Baskerville:ital@0;1&family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/transition.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- TRANSITION OVERLAY -->
+<div id="transition-overlay">
+  <div class="t-panel"></div>
+  <div class="t-panel"></div>
+  <div class="t-panel"></div>
+  <div class="t-logo">NIKE</div>
+</div>
+
+<!-- PROGRESS BAR (landing) -->
+<div id="progress"></div>
+
+<!-- DUST PARTICLES -->
+<div id="dust"></div>
+
+<!-- ═══════════ LANDING VIEW ═══════════ -->
+<div id="view-landing">
+
+  <!-- NAV -->
+  <nav class="landing-nav">
+    <div class="nav-logo"><span class="swoosh">✔</span> NIKE</div>
+
+  </nav>
+
+  <!-- FIXED STAGE -->
+  <div id="stage">
+    <div id="bg"></div>
+    <div id="energy"></div>
+    <div id="shoe-wrap">
+      <img id="shoe-hero"
+        src="https://images.unsplash.com/photo-1617611413968-537a2ba4986d?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="Nike Logo"
+      />
+    </div>
+
+    <!-- HERO TEXT -->
+    <div class="scene" id="scene-hero">
+      <span class="hero-eyebrow" id="hero-eyebrow">L'univers Nike — une exploration</span>
+      <h1 class="hero-title" id="hero-title">
+        <span class="line"><span>JUST</span></span>
+        <span class="line"><span>DO</span></span>
+        <span class="line"><span>IT.</span></span>
+      </h1>
+    </div>
+
+    <!-- CARD 1 -->
+    <div class="text-card" id="card-1">
+      <span class="big-num">01</span>
+      <span class="headline">Née sur<br>les terrains</span>
+      <p class="body">L'Air Force 1 a quitté les parquets pour conquérir les rues du monde entier. Une silhouette intemporelle qui transcende les générations — portée par les légendes, adoptée par tout le monde.</p>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="text-card" id="card-2">
+      <span class="product-label">La silhouette qui a tout changé</span>
+      <span class="product-name">Air Jordan 1<br>Retro High OG</span>
+      <p class="product-desc">En 1985, Nike a brisé les règles de la NBA.<br>Depuis, le monde n'a plus jamais regardé une chaussure de la même façon.</p>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="text-card" id="card-3">
+      <div class="collection-title">Trois <em>Icônes</em></div>
+      <p class="collection-sub">Des silhouettes qui ont redéfini la culture sneaker.</p>
+      <div class="product-row">
+        <div class="product-card">
+          <span class="pc-tag">Depuis 1982</span>
+          <div class="pc-shoe"><img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=400&q=80&auto=format&fit=crop" alt="Nike Air Force 1" /></div>
+          <div class="pc-body">
+            <span class="pc-name">Air Force 1</span>
+            <div class="pc-divider"></div>
+            <p class="pc-desc">La première basket Nike à accueillir la technologie Air. Simple. Parfaite. Éternelle.</p>
+            <span class="pc-arrow">Explorer →</span>
+          </div>
+        </div>
+        <div class="product-card" style="border-color:rgba(230,48,34,0.35);background:rgba(230,48,34,0.06)">
+          <span class="pc-tag" style="color:var(--red)">✦ Légendaire</span>
+          <div class="pc-shoe"><img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=400&q=80&auto=format&fit=crop" alt="Air Jordan 4" /></div>
+          <div class="pc-body">
+            <span class="pc-name">Air Jordan 4</span>
+            <div class="pc-divider"></div>
+            <p class="pc-desc">Dessinée par Tinker Hatfield. Portée par Michael Jordan au sommet de sa gloire.</p>
+            <span class="pc-arrow">Explorer →</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="pc-tag">Depuis 1995</span>
+          <div class="pc-shoe"><img src="https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=400&q=80&auto=format&fit=crop" alt="Nike Air Max 95" /></div>
+          <div class="pc-body">
+            <span class="pc-name">Air Max 95</span>
+            <div class="pc-divider"></div>
+            <p class="pc-desc">Inspirée de l'anatomie humaine. Une révolution visuelle qui redéfinit ce que peut être une sneaker.</p>
+            <span class="pc-arrow">Explorer →</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="text-card" id="card-4">
+      <div class="manifesto">
+        <div>PLUS</div>
+        <div><span class="ghost">QU'UNE</span></div>
+        <div><span class="accent">PAIRE.</span></div>
+      </div>
+      <p class="mani-sub">Chaque Nike porte en elle une histoire,<br>une culture, un mouvement. À toi de l'explorer.</p>
+    </div>
+
+    <div id="vignette"></div>
+  </div>
+
+  <!-- UI OVERLAYS -->
+  <div id="scroll-hint">↓ &nbsp; scroll &nbsp; ↓</div>
+  <div id="section-num">01 / 04</div>
+  <button id="btn-decouvrir" onclick="goToShop()">Découvrir →</button>
+
+</div><!-- /view-landing -->
+
+
+<!-- ═══════════ SHOP VIEW ═══════════ -->
+<div id="view-shop">
+
+  <nav class="shop-nav">
+    <a href="#" class="shop-nav-logo" onclick="goToLanding(); return false;">
+      <svg viewBox="0 0 512 192" xmlns="http://www.w3.org/2000/svg">
+        <path d="M483.55 0L171.1 124.03c-21.5 8.5-40.9 12.76-58.2 12.76-26.5 0-45.4-9.26-56.7-27.78C44.7 88.43 51.6 58.1 74.3 34.3L0 162.43c14.8 8.8 32.4 13.2 52.8 13.2 24.5 0 52.5-6.9 84-20.7L512 28.5 483.55 0z" fill="#111"/>
+      </svg>
+      <span class="shop-nav-logo-text">NIKE</span>
+    </a>
+    <button class="nav-back-btn" onclick="goToLanding()">← Retour</button>
+  </nav>
+
+  <!-- HERO -->
+  <div class="shop-hero">
+    <div class="hero-track" id="hero-track"></div>
+    <div class="shop-hero-text" id="hero-text">
+      <div class="shop-hero-eyebrow">
+        <span class="hero-eyebrow-dot"></span>
+        <span class="hero-eyebrow-text" id="h-eyebrow"></span>
+      </div>
+      <div class="shop-hero-name" id="h-name"></div>
+      <div class="shop-hero-desc" id="h-desc"></div>
+    </div>
+    <button class="hero-arrow prev" id="hero-prev">&#8592;</button>
+    <button class="hero-arrow next" id="hero-next">&#8594;</button>
+    <div class="hero-counter"><em id="h-cur">1</em> / <span id="h-total">12</span></div>
+    <div class="hero-dots" id="hero-dots"></div>
+    <div class="hero-bar"><div class="hero-bar-fill" id="hero-bar-fill" style="width:0%"></div></div>
+  </div>
+
+  <!-- FILTER BAR -->
+  <div class="filter-bar" id="filter-bar">
+    <div class="pill active" data-cat="all">Toutes</div>
+    <div class="pill" data-cat="jordan">Jordan</div>
+    <div class="pill" data-cat="airmax">Air Max</div>
+    <div class="pill" data-cat="dunk">Dunk</div>
+    <div class="pill" data-cat="lifestyle">Lifestyle</div>
+    <div class="pill" data-cat="running">Running</div>
+  </div>
+
+  <!-- GRID -->
+  <div class="shop-section">
+    <div class="section-head">
+      <h2>La <span class="grad-title">Collection</span></h2>
+      <p class="meta" id="count-label">20 silhouettes</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+
+</div><!-- /view-shop -->
+
+
+<script>
+/* ══════════════════════════════════════════════════════════
+   TRANSITION LOGIC
+══════════════════════════════════════════════════════════ */
+const overlay = document.getElementById('transition-overlay');
+const viewLanding = document.getElementById('view-landing');
+const viewShop    = document.getElementById('view-shop');
+
+function goToShop() {
+  // 1. Panels slide up
+  overlay.classList.add('enter');
+
+  // 2. Halfway: swap views
+  setTimeout(() => {
+    viewLanding.style.display = 'none';
+    document.getElementById('progress').style.display = 'none';
+    document.getElementById('scroll-hint').style.display = 'none';
+    document.getElementById('section-num').style.display = 'none';
+    document.getElementById('btn-decouvrir').style.display = 'none';
+    viewShop.style.display = 'block';
+    // Init shop if first time
+    if (!shopInitialized) initShop();
+    window.scrollTo(0, 0);
+  }, 650);
+
+  // 3. Panels slide down out
+  setTimeout(() => {
+    overlay.classList.remove('enter');
+    overlay.classList.add('exit');
+    setTimeout(() => overlay.classList.remove('exit'), 800);
+  }, 900);
+}
+
+function goToLanding() {
+  overlay.classList.add('enter');
+
+  setTimeout(() => {
+    viewShop.style.display = 'none';
+    viewLanding.style.display = 'block';
+    document.getElementById('progress').style.display = 'block';
+    document.getElementById('scroll-hint').style.display = 'block';
+    document.getElementById('section-num').style.display = 'block';
+    document.getElementById('btn-decouvrir').style.display = 'block';
+    window.scrollTo(0, 0);
+  }, 650);
+
+  setTimeout(() => {
+    overlay.classList.remove('enter');
+    overlay.classList.add('exit');
+    setTimeout(() => overlay.classList.remove('exit'), 800);
+  }, 900);
+}
+
+/* ══════════════════════════════════════════════════════════
+   LANDING — DUST PARTICLES
+══════════════════════════════════════════════════════════ */
+const dustEl = document.getElementById('dust');
+for (let i = 0; i < 35; i++) {
+  const d = document.createElement('div');
+  d.classList.add('dust-p');
+  const dur = 10 + Math.random() * 20;
+  d.style.cssText = `left:${Math.random()*100}%;bottom:${Math.random()*30}%;--dx:${(Math.random()-0.5)*60}px;animation-duration:${dur}s;animation-delay:${Math.random()*dur}s;opacity:0;width:${Math.random()>0.5?'1px':'2px'};height:${Math.random()>0.5?'1px':'2px'};`;
+  dustEl.appendChild(d);
+}
+
+/* ENERGY LINES */
+const energyEl = document.getElementById('energy');
+for (let i = 0; i < 5; i++) {
+  const l = document.createElement('div');
+  l.classList.add('e-line');
+  const w = 30 + Math.random() * 50;
+  l.style.cssText = `top:${20+Math.random()*70}%;left:${Math.random()*60}%;width:${w}vw;animation-duration:${3+Math.random()*4}s;animation-delay:${Math.random()*6}s;opacity:0;`;
+  energyEl.appendChild(l);
+}
+
+/* HERO EYEBROW */
+setTimeout(() => {
+  const ey = document.getElementById('hero-eyebrow');
+  if (ey) { ey.style.transition = 'opacity 1s'; ey.style.opacity = '0.7'; }
+}, 600);
+
+/* SHOE PARALLAX */
+const shoeEl = document.getElementById('shoe-hero');
+document.addEventListener('mousemove', e => {
+  if (viewLanding.style.display === 'none') return;
+  const nx = (e.clientX / window.innerWidth  - 0.5);
+  const ny = (e.clientY / window.innerHeight - 0.5);
+  if (shoeEl) {
+    shoeEl.style.transform = `translate(-50%, -42%) rotate(${-8 + nx*4}deg) translateX(${nx*18}px) translateY(${ny*10}px)`;
+  }
+});
+
+/* SCROLL ENGINE */
+const maxScroll = document.body.scrollHeight - window.innerHeight;
+function clamp(v,a,b){ return Math.max(a,Math.min(b,v)); }
+function smoothstep(a,b,t){ t=clamp((t-a)/(b-a),0,1); return t*t*(3-2*t); }
+
+const cards = ['card-1','card-2','card-3','card-4'];
+const cardRanges = [[0.08,0.30],[0.30,0.52],[0.52,0.78],[0.78,1.00]];
+
+window.addEventListener('scroll', onScroll, { passive: true });
+function onScroll() {
+  if (viewLanding.style.display === 'none') return;
+  const p = clamp(window.scrollY / maxScroll, 0, 1);
+  document.getElementById('progress').style.setProperty('--prog', (p*100)+'%');
+  document.getElementById('scroll-hint').style.opacity = Math.max(0, 1 - p * 12);
+
+  const shoeOpacity = 1 - smoothstep(0.04, 0.18, p);
+  if (shoeEl) {
+    shoeEl.style.opacity = shoeOpacity;
+    shoeEl.style.visibility = shoeOpacity <= 0.01 ? 'hidden' : 'visible';
+    shoeEl.style.filter = `drop-shadow(0 40px 80px rgba(230,48,34,${0.25*shoeOpacity})) blur(${smoothstep(0.04,0.18,p)*8}px)`;
+  }
+
+  // Changer la couleur de JUST / IT au scroll pour rester lisible sur le logo
+  const heroTitleEl = document.getElementById('hero-title');
+  if (heroTitleEl) {
+    const lines = heroTitleEl.querySelectorAll('.line span');
+    // overlapT = 1 quand logo superpose le texte, 0 sinon
+    const overlapT = smoothstep(0.01, 0.07, p) * (1 - smoothstep(0.11, 0.18, p));
+    // blanc -> rouge vif quand overlap, retour blanc ensuite
+    const r = Math.round(245 + (230 - 245) * overlapT);
+    const g = Math.round(244 + (48  - 244) * overlapT);
+    const b = Math.round(240 + (34  - 240) * overlapT);
+    const shadow = overlapT > 0.05
+      ? `0 2px 20px rgba(0,0,0,0.95), 0 0 40px rgba(0,0,0,0.8)`
+      : `0 2px 32px rgba(0,0,0,0.5)`;
+    lines.forEach((s, i) => {
+      if (i === 1) { s.style.color = 'var(--red)'; return; } // "DO" reste rouge
+      s.style.color = `rgb(${r},${g},${b})`;
+      s.style.textShadow = shadow;
+    });
+  }
+
+  const heroOp = 1 - smoothstep(0.04, 0.14, p);
+  ['hero-title','hero-sub','hero-eyebrow'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.style.opacity = heroOp * (id === 'hero-eyebrow' ? 0.7 : 1);
+  });
+
+  const bg = document.getElementById('bg');
+  if (p < 0.30)      bg.style.background = '#080808';
+  else if (p < 0.52) bg.style.background = '#0c0808';
+  else if (p < 0.78) bg.style.background = '#090909';
+  else               bg.style.background = '#0a0404';
+
+  cardRanges.forEach(([from, to], i) => {
+    const el = document.getElementById(cards[i]);
+    if (!el) return;
+    const local = (p - from) / (to - from);
+    const fadeIn  = smoothstep(0, 0.12, local);
+    const fadeOut = smoothstep(0.82, 1.00, local);
+    const op = fadeIn * (1 - fadeOut);
+    el.style.opacity = op;
+    el.style.pointerEvents = op > 0.3 ? 'all' : 'none';
+    const dy = (1 - fadeIn) * 40 - fadeOut * 30;
+    el.style.transform = el.id === 'card-2'
+      ? `translateY(calc(-50% + ${dy}px))`
+      : el.id === 'card-4'
+      ? `translate(-50%, calc(-50% + ${dy}px))`
+      : `translateY(${dy}px)`;
+    if (op > 0.5) document.getElementById('section-num').textContent = `0${i+1} / 04`;
+  });
+  if (p < 0.08) document.getElementById('section-num').textContent = '01 / 04';
+
+  const energyLines = energyEl.querySelectorAll('.e-line');
+  const atTransition = cardRanges.some(([from]) => Math.abs(p - from) < 0.03);
+  energyLines.forEach(l => { l.style.opacity = atTransition ? '0.8' : '0'; });
+}
+onScroll();
+
+/* ══════════════════════════════════════════════════════════
+   SHOP — INIT
+══════════════════════════════════════════════════════════ */
+let shopInitialized = false;
+
+const sneakers = [
+  {id:1,  name:"Air Jordan 1 High OG",  sub:"Chicago — La paire qui a tout commencé.",                    img:"https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop", tag:"icon", cat:"jordan",   eyebrow:"Jordan · 1985", price:190, rating:4.9, colors:["#e63022","#080808","#1a6fc4"], desc:"La Chicago colorway de 1985. Bannie par la NBA, portée par MJ à chaque match malgré les amendes. Elle a changé l'histoire du basketball et de la mode pour toujours."},
+  {id:2,  name:"Air Jordan 4 Retro",    sub:"Black Cat — Tinker Hatfield à son sommet.",                  img:"https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=800&q=80&auto=format&fit=crop", tag:"icon", cat:"jordan",   eyebrow:"Jordan · 1989", price:210, rating:4.8, colors:["#080808","#c8a96e","#2563eb"], desc:"Tinker Hatfield au sommet de son art. Le Black Cat tient son nom du surnom de Michael Jordan — silencieux, précis, implacable. Une Jordan pour les puristes."},
+  {id:3,  name:"Air Jordan 3 Retro",    sub:"Fire Red — Première Jordan avec le Jumpman.",                img:"https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800&q=80&auto=format&fit=crop", tag:"icon", cat:"jordan",   eyebrow:"Jordan · 1988", price:185, rating:4.7, colors:["#e63022","#f5f4f0","#080808"], desc:"La première Jordan à arborer le Jumpman. Le coloris Fire Red a explosé la culture sneaker en 1988 et reste l'une des releases les plus attendues à chaque retour."},
+  {id:4,  name:"Air Jordan 11 Retro",   sub:"Space Jam — Né sur un plateau de tournage.",                 img:"https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop", tag:"icon", cat:"jordan",   eyebrow:"Jordan · 1995", price:220, rating:5.0, colors:["#080808","#7c3aed","#f5f4f0"], desc:"Née pour le film Space Jam en 1995. La tige en cuir verni, les lacets argentés, le design épuré — la Jordan 11 reste unanimement considérée comme la plus belle jamais créée."},
+  {id:5,  name:"Air Jordan 6 Carmine",  sub:"La Jordan du premier titre NBA de Michael.",                 img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop",    tag:"col",  cat:"jordan",   eyebrow:"Jordan · 1991", price:175, rating:4.8, colors:["#e63022","#f5f4f0","#080808"], desc:"Michael Jordan a remporté son premier titre NBA avec cette paire aux pieds en 1991. Le Carmine reste l'un des colorways les plus chargés d'histoire du sport."},
+  {id:6,  name:"Air Force 1 \'07",     sub:"La première sneaker à intégrer la technologie Air.",         img:"https://images.unsplash.com/photo-1584735175315-9d5df23be620?w=800&q=80&auto=format&fit=crop", tag:"icon", cat:"lifestyle", eyebrow:"Lifestyle · 1982", price:110, rating:4.6, colors:["#f5f4f0","#080808","#e63022"], desc:"1982. La première sneaker à intégrer la technologie Air. Passée du parquet à la rue, l'AF1 est devenue l'une des chaussures les plus vendues de l'histoire de Nike."},
+  {id:7,  name:"Nike Blazer Mid \'77", sub:"Née sur les courts de basketball en 1972.",                  img:"https://images.unsplash.com/photo-1556906781-9a412961a28f?w=800&q=80&auto=format&fit=crop",   tag:"new",  cat:"lifestyle", eyebrow:"Lifestyle · 1972", price:105, rating:4.5, colors:["#f5f4f0","#c8a96e","#2563eb"], desc:"Née sur les courts de basketball en 1972, avant même la création du Swoosh. Le Blazer Mid incarne l'ADN originel de Nike : simple, robuste, iconique."},
+  {id:8,  name:"Nike Court Vision Low", sub:"Un classique revisité pour la vie urbaine.",                 img:"https://images.pexels.com/photos/2300334/pexels-photo-2300334.jpeg?auto=compress&cs=tinysrgb&w=800", tag:"col", cat:"lifestyle", eyebrow:"Lifestyle", price:80, rating:4.3, colors:["#f5f4f0","#080808","#10b981"], desc:"Le style court vintage revisité pour la vie moderne. La Court Vision reprend les codes du basketball old school avec une construction légère et une silhouette propre."},
+  {id:9,  name:"Nike Internationalist", sub:"Un classique du running des années 80.",                     img:"https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=800", tag:"col", cat:"lifestyle", eyebrow:"Lifestyle · 1982", price:90, rating:4.4, colors:["#c8a96e","#080808","#e63022"], desc:"Un runner des années 80 devenu icône du lifestyle. Légère, colorée, intemporelle — l'Internationalist traverse les décennies sans perdre une once de pertinence."},
+  {id:10, name:"Air Max 1",             sub:"1987 — La première fenêtre Air visible au monde.",           img:"https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop", tag:"icon", cat:"airmax",   eyebrow:"Air Max · 1987", price:130, rating:4.7, colors:["#e63022","#f5f4f0","#2563eb"], desc:"1987. Tinker Hatfield a convaincu Phil Knight en un dessin. La première fenêtre Air visible au monde. L'Air Max 1 a littéralement changé la façon dont on pense la chaussure."},
+  {id:11, name:"Air Max 95",            sub:"Inspirée de l\'anatomie humaine par Sergio Lozano.",        img:"https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800&q=80&auto=format&fit=crop",   tag:"icon", cat:"airmax",   eyebrow:"Air Max · 1995", price:160, rating:4.8, colors:["#080808","#10b981","#fbbf24"], desc:"Sergio Lozano s'est inspiré de l'anatomie humaine — le dos, les muscles, la colonne vertébrale. Choquante à sa sortie, adorée aujourd'hui. L'Air Max 95 ne ressemble à rien d'autre."},
+  {id:12, name:"Air Max Plus",          sub:"1998 — Le Tuned Air qui a redéfini la rue.",                 img:"https://images.unsplash.com/photo-1579338559194-a162d19bf842?w=800&q=80&auto=format&fit=crop", tag:"new",  cat:"airmax",   eyebrow:"Air Max · 1998", price:150, rating:4.6, colors:["#080808","#e63022","#c8a96e"], desc:"1998. Le Tuned Air System sous la semelle. Agressif, futuriste, de la rue. Le TN a trouvé son public bien loin des salles de sport et ne l'a jamais quitté."},
+  {id:13, name:"Air Max 270",           sub:"La plus grande unité Air jamais conçue pour le lifestyle.",  img:"https://images.pexels.com/photos/4397840/pexels-photo-4397840.jpeg?auto=compress&cs=tinysrgb&w=800", tag:"col", cat:"airmax",   eyebrow:"Air Max · 2018", price:140, rating:4.5, colors:["#f5f4f0","#080808","#7c3aed"], desc:"La plus grande unité Air jamais conçue pour un modèle lifestyle. La 270° d'absorption fait de chaque pas une expérience. Confort maximal, silhouette maximale."},
+  {id:14, name:"Air Max Excee",         sub:"L\'héritage Air Max dans une silhouette épurée.",           img:"https://images.pexels.com/photos/2421374/pexels-photo-2421374.jpeg?auto=compress&cs=tinysrgb&w=800", tag:"new", cat:"airmax",   eyebrow:"Air Max", price:100, rating:4.2, colors:["#f5f4f0","#2563eb","#e63022"], desc:"L'héritage Air Max distillé dans une silhouette épurée. L'Excee reprend le meilleur des classiques pour en faire quelque chose de frais, accessible et quotidien."},
+  {id:15, name:"Dunk Low Panda",        sub:"Le coloris le plus emblématique de la culture Dunk.",        img:"https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop", tag:"icon", cat:"dunk",     eyebrow:"Dunk · 2021", price:110, rating:4.9, colors:["#f5f4f0","#080808","#e63022"], desc:"Noir et blanc. Rien d'autre. Le Panda est devenu en quelques années l'un des colorways les plus reproduits, copiés, désirés de toute l'histoire de la sneaker culture."},
+  {id:16, name:"Dunk High Pro",         sub:"Varsity Red — Le retour du haut de la cheville.",            img:"https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=800", tag:"col", cat:"dunk",     eyebrow:"Dunk", price:120, rating:4.5, colors:["#e63022","#f5f4f0","#080808"], desc:"Le Varsity Red au niveau de la cheville. La Dunk High revient aux origines — les terrains de NCAA des années 80 — avec tout le bagage culturel accumulé depuis."},
+  {id:17, name:"Dunk Low Univ Blue",    sub:"University Blue — Un coloris devenu légende.",               img:"https://images.pexels.com/photos/1895943/pexels-photo-1895943.jpeg?auto=compress&cs=tinysrgb&w=800", tag:"new", cat:"dunk",     eyebrow:"Dunk · 2021", price:115, rating:4.7, colors:["#2563eb","#f5f4f0","#080808"], desc:"University Blue, colorway légendaire. Lancé en 2021, sold out en secondes. La Dunk Low Univ Blue est devenue une référence absolue de la culture sneaker contemporaine."},
+  {id:18, name:"Zoom Pegasus 40",       sub:"Quarante ans d\'innovation au service du running.",         img:"https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop", tag:"new",  cat:"running",  eyebrow:"Running", price:135, rating:4.6, colors:["#10b981","#080808","#fbbf24"], desc:"40 ans d'innovation condensés dans une seule chaussure. Le Zoom Air à l'avant, la plateforme solide, la tige légère — le Pegasus reste le runner le plus universel de Nike."},
+  {id:19, name:"React Infinity Run",    sub:"Conçu pour réduire les blessures de 52%.",                  img:"https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop", tag:"col",  cat:"running",  eyebrow:"Running", price:160, rating:4.7, colors:["#f5f4f0","#e63022","#2563eb"], desc:"Conçu cliniquement pour réduire les blessures de 52% selon les études Nike. La React Infinity Run est une déclaration : la technologie au service de votre durée de vie sportive."},
+  {id:20, name:"Air Zoom Tempo NEXT%",  sub:"La technologie des élites, pour tous les coureurs.",         img:"https://images.pexels.com/photos/1032110/pexels-photo-1032110.jpeg?auto=compress&cs=tinysrgb&w=800", tag:"new", cat:"running",  eyebrow:"Running", price:180, rating:4.8, colors:["#080808","#fbbf24","#10b981"], desc:"La technologie des athlètes d'élite, rendue accessible. ZoomX foam, Zoom Air, plaque carbone partielle — le Tempo NEXT% est une fusée dans une chaussure de running."},
+];
+
+const tagLabel = { new:'Nouveau', icon:'Icône', col:'Collection' };
+const tagClass  = { new:'tag-new', icon:'tag-icon', col:'tag-col' };
+let active = 'all', current = 0, timer = null, raf = null, rafStart = null;
+const DELAY = 4400;
+
+const heroItems = [
+  {name:"Air Max 1",           img:"https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=1400&q=90&auto=format&fit=crop", tag:"icon", cat:"airmax",   eyebrow:"Air Max · 1987",   pos:"center 40%"},
+  {name:"Air Jordan 6 Carmine",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1400&q=90&auto=format&fit=crop",    tag:"col",  cat:"jordan",   eyebrow:"Jordan · 1991",    pos:"center 35%"},
+  {name:"Zoom Pegasus 40",     img:"https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=1400&q=90&auto=format&fit=crop", tag:"new",  cat:"running",  eyebrow:"Running",           pos:"center 40%"},
+  {name:"Nike Blazer Mid '77", img:"https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=1400&q=90&auto=format&fit=crop",   tag:"new",  cat:"lifestyle", eyebrow:"Lifestyle · 1972", pos:"center 45%"},
+  {name:"Air Jordan 1 High OG",img:"https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=1400&q=90&auto=format&fit=crop", tag:"icon", cat:"jordan",   eyebrow:"Jordan · 1985",    pos:"center 38%"},
+  {name:"Air Jordan 3 Retro",  img:"https://images.unsplash.com/photo-1617611413968-537a2ba4986d?w=1400&q=90&auto=format&fit=crop", tag:"icon", cat:"jordan",   eyebrow:"Jordan · 1988",    pos:"center 40%"},
+  {name:"React Infinity Run",  img:"https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=1400&q=90&auto=format&fit=crop", tag:"col",  cat:"running",  eyebrow:"Running",           pos:"center 45%"},
+  {name:"Air Jordan 4 Retro",  img:"https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=1400&q=90&auto=format&fit=crop", tag:"icon", cat:"jordan",   eyebrow:"Jordan · 1989",    pos:"center 35%"},
+  {name:"Air Max 95",          img:"https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=1400&q=90&auto=format&fit=crop",   tag:"icon", cat:"airmax",   eyebrow:"Air Max · 1995",   pos:"center 40%"},
+  {name:"Nike Dunk Low",       img:"https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=1400&q=90&auto=format&fit=crop", tag:"icon", cat:"dunk",     eyebrow:"Dunk · 2021",      pos:"center 35%"},
+  {name:"Air Force 1",         img:"https://images.unsplash.com/photo-1731132198530-e4b2dc51d511?w=1400&q=90&auto=format&fit=crop", tag:"icon", cat:"lifestyle",eyebrow:"Lifestyle · 1982", pos:"center 30%"},
+  {name:"Air Max Excee",       img:"https://images.unsplash.com/photo-1579338559194-a162d19bf842?w=1400&q=90&auto=format&fit=crop", tag:"new",  cat:"airmax",   eyebrow:"Air Max",          pos:"center 40%"},
+];
+
+function initShop() {
+  shopInitialized = true;
+  const trackEl = document.getElementById('hero-track');
+  const dotsEl  = document.getElementById('hero-dots');
+  document.getElementById('h-total').textContent = heroItems.length;
+
+  heroItems.forEach((s, i) => {
+    const slide = document.createElement('div');
+    slide.className = 'hero-slide';
+    slide.innerHTML = `<img src="${s.img}" alt="${s.name}" loading="${i < 2 ? 'eager' : 'lazy'}" style="object-position:${s.pos || 'center center'}">`;
+    trackEl.appendChild(slide);
+    const dot = document.createElement('div');
+    dot.className = 'dot' + (i === 0 ? ' active' : '');
+    dot.onclick = () => { goTo(i); resetTimer(); };
+    dotsEl.appendChild(dot);
+  });
+
+  function updateTrack() { trackEl.style.transform = `translateX(-${current * 100}%)`; }
+  function updateDots()  { dotsEl.querySelectorAll('.dot').forEach((d,i) => d.classList.toggle('active', i === current)); }
+  function updateText(s) {
+    const el = document.getElementById('hero-text');
+    el.classList.add('out');
+    setTimeout(() => {
+      document.getElementById('h-eyebrow').textContent = s.eyebrow;
+      const words = s.name.split(' ');
+      const last = words.pop();
+      document.getElementById('h-name').innerHTML = words.join(' ') + ' <span class="grad">' + last + '</span>';
+      document.getElementById('h-desc').textContent = s.sub || '';
+      document.getElementById('h-cur').textContent = current + 1;
+      el.classList.remove('out');
+      el.classList.add('in');
+      requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('in')));
+    }, 280);
+  }
+  function goTo(idx) {
+    current = ((idx % heroItems.length) + heroItems.length) % heroItems.length;
+    updateTrack(); updateDots(); updateText(heroItems[current]);
+  }
+  function startProgress() {
+    cancelAnimationFrame(raf);
+    const fill = document.getElementById('hero-bar-fill');
+    fill.style.transition = 'none'; fill.style.width = '0%';
+    rafStart = performance.now();
+    function tick(now) {
+      const p = Math.min(((now - rafStart) / DELAY) * 100, 100);
+      fill.style.width = p + '%';
+      if (p < 100) raf = requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(() => raf = requestAnimationFrame(tick));
+  }
+  function resetTimer() {
+    clearInterval(timer); startProgress();
+    timer = setInterval(() => { goTo(current + 1); startProgress(); }, DELAY);
+  }
+
+  document.getElementById('hero-prev').onclick = () => { goTo(current - 1); resetTimer(); };
+  document.getElementById('hero-next').onclick = () => { goTo(current + 1); resetTimer(); };
+
+  let dragX = null;
+  trackEl.addEventListener('pointerdown', e => { dragX = e.clientX; trackEl.setPointerCapture(e.pointerId); });
+  trackEl.addEventListener('pointerup', e => {
+    if (dragX === null) return;
+    if (Math.abs(e.clientX - dragX) > 48) { goTo(e.clientX < dragX ? current + 1 : current - 1); resetTimer(); }
+    dragX = null;
+  });
+
+  goTo(0); resetTimer();
+
+  // Grid
+  function render() {
+    const list = active === 'all' ? sneakers : sneakers.filter(s => s.cat === active);
+    document.getElementById('count-label').textContent = list.length + ' silhouette' + (list.length > 1 ? 's' : '');
+    document.getElementById('grid').innerHTML = list.map(s => `
+      <div class="card" data-cat="${s.cat}" onclick="openModal(sneakers.find(x=>x.id===${s.id}))">
+        <div class="card-img">
+          <div class="card-tag ${tagClass[s.tag]}">${tagLabel[s.tag]}</div>
+          <img src="${s.img}" alt="${s.name}" loading="lazy">
+        </div>
+        <div class="card-body">
+          <div class="card-name">${s.name}</div>
+          <div class="card-sub">${s.sub}</div>
+        </div>
+        <div class="card-footer">
+          <button class="btn-voir" onclick="event.stopPropagation();openModal(sneakers.find(x=>x.id===${s.id}))"><span>Voir la paire</span></button>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  document.getElementById('filter-bar').addEventListener('click', e => {
+    const pill = e.target.closest('.pill');
+    if (!pill) return;
+    document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+    pill.classList.add('active');
+    active = pill.dataset.cat;
+    render();
+  });
+
+  render();
+}
+
+
+/* ══════════════════════════════════════════════════════════
+   PRODUCT MODAL LOGIC
+══════════════════════════════════════════════════════════ */
+const sizes = [38, 39, 40, 41, 42, 43, 44, 45, 46];
+let modalSelectedSize = null;
+let modalSelectedColor = 0;
+
+function openModal(sneaker) {
+  // Image
+  const modalImg = document.getElementById('modal-img');
+  modalImg.src = sneaker.img;
+  modalImg.alt = sneaker.name;
+  modalImg.style.filter = 'none';
+  modalImg.style.opacity = '1';
+  // Text
+  document.getElementById('modal-eyebrow').textContent = sneaker.eyebrow || sneaker.cat;
+  document.getElementById('modal-name').textContent = sneaker.name;
+  // Stars
+  const rating = sneaker.rating || 4.5;
+  let starsHtml = '';
+  for (let i = 1; i <= 5; i++) {
+    if (i <= Math.floor(rating)) starsHtml += '<span class="star">★</span>';
+    else if (i - rating < 1) starsHtml += '<span class="star half">★</span>';
+    else starsHtml += '<span class="star" style="color:#e2e8f0">★</span>';
+  }
+  document.getElementById('modal-stars').innerHTML = starsHtml;
+  document.getElementById('modal-rating-num').textContent = rating.toFixed(1);
+  document.getElementById('modal-desc').textContent = sneaker.desc || sneaker.sub || '';
+  // Colors
+  modalSelectedColor = 0;
+  const colorsEl = document.getElementById('modal-colors');
+  colorsEl.innerHTML = (sneaker.colors || ['#080808','#f5f4f0','#e63022']).map((c, i) =>
+    `<div class="color-swatch ${i===0?'active':''}" style="background:${c}" data-idx="${i}" onclick="selectColor(this, '${sneaker.img}')"></div>`
+  ).join('');
+  // Sizes
+  modalSelectedSize = null;
+  const sizesEl = document.getElementById('modal-sizes');
+  sizesEl.innerHTML = sizes.map(s =>
+    `<button class="size-btn" data-size="${s}" onclick="selectSize(this)">${s}</button>`
+  ).join('');
+  // Open
+  document.getElementById('modal-backdrop').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+// Table de correspondance couleur hex → filtre CSS hue-rotate
+function hexToFilter(hex) {
+  // On convertit la couleur hex en HSL pour calculer le hue-rotate à appliquer
+  hex = hex.replace('#','');
+  const r = parseInt(hex.slice(0,2),16)/255;
+  const g = parseInt(hex.slice(2,4),16)/255;
+  const b = parseInt(hex.slice(4,6),16)/255;
+  const max = Math.max(r,g,b), min = Math.min(r,g,b);
+  let h = 0;
+  if (max !== min) {
+    const d = max - min;
+    if (max === r) h = ((g - b) / d + (g < b ? 6 : 0)) / 6;
+    else if (max === g) h = ((b - r) / d + 2) / 6;
+    else h = ((r - g) / d + 4) / 6;
+  }
+  const targetHue = Math.round(h * 360);
+  const s = max === min ? 0 : (max - min) / (max < 0.5 ? max + min : 2 - max - min);
+  const l = (max + min) / 2;
+
+  // Couleur de base de l'image ≈ neutre (hue ~30°, chaussures souvent beige/blanc)
+  // On calcule la rotation nécessaire
+  const baseHue = 30;
+  const rotate = targetHue - baseHue;
+
+  // Cas spéciaux : noir/blanc/gris → désaturer
+  if (l < 0.12) return 'brightness(0.35) saturate(0.2)';
+  if (l > 0.88 && s < 0.15) return 'brightness(1.15) saturate(0.3)';
+  if (s < 0.12) return `brightness(${0.5 + l * 0.8}) saturate(0.2)`;
+
+  return `hue-rotate(${rotate}deg) saturate(${1.2 + s * 1.5}) brightness(${0.85 + l * 0.25})`;
+}
+
+function selectColor(el, baseImg) {
+  document.querySelectorAll('.color-swatch').forEach(s => s.classList.remove('active'));
+  el.classList.add('active');
+  const color = el.style.background;
+  const img = document.getElementById('modal-img');
+  // Flash d'animation
+  img.style.opacity = '0.7';
+  setTimeout(() => {
+    img.style.filter = hexToFilter(color) + ' drop-shadow(0 12px 28px rgba(0,0,0,0.18))';
+    img.style.opacity = '1';
+  }, 80);
+}
+
+function selectSize(el) {
+  document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  modalSelectedSize = el.dataset.size;
+}
+
+
+
+function closeModal(e) {
+  if (e.target === document.getElementById('modal-backdrop')) closeModalBtn();
+}
+function closeModalBtn() {
+  document.getElementById('modal-backdrop').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModalBtn(); });
+
+</script>
+
+<!-- PRODUCT MODAL -->
+<div id="modal-backdrop" onclick="closeModal(event)">
+  <div id="product-modal">
+    <div class="modal-header">
+      <button class="modal-back" onclick="closeModalBtn()">&#8592;</button>
+      <div class="modal-swoosh">✔ NIKE</div>
+    </div>
+    <div class="modal-img-wrap">
+      <img id="modal-img" src="" alt="">
+      <div class="modal-img-dots">
+        <span class="active"></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-eyebrow" id="modal-eyebrow"></div>
+      <div class="modal-name" id="modal-name"></div>
+      <div class="modal-stars">
+        <div class="stars-row" id="modal-stars"></div>
+        <span class="modal-rating-num" id="modal-rating-num"></span>
+      </div>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-section-label">Sélectionner la couleur</div>
+      <div class="color-swatches" id="modal-colors"></div>
+      <div class="modal-section-label">Sélectionner la taille</div>
+      <div class="size-grid" id="modal-sizes"></div>
+
+    </div>
+  </div>
+</div>
+
+  <!-- Scripts -->
+  <script src="js/transition.js"></script>
+  <script src="js/landing.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/modal.js"></script>
+</body>
+</html>

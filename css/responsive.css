@@ -1,0 +1,225 @@
+/* ══════════════════════════════════════════════════════════
+   RESPONSIVE — MOBILE FIRST
+══════════════════════════════════════════════════════════ */
+
+/* ── Tablet (≤ 900px) ── */
+@media (max-width: 900px) {
+  /* LANDING NAV */
+  nav.landing-nav { padding: 20px 28px; }
+
+  /* HERO TITLE */
+  .hero-title { font-size: clamp(60px, 13vw, 160px); }
+
+  /* CARDS */
+  #card-1 { left: 5%; max-width: 380px; }
+  #card-2 { right: 5%; max-width: 300px; }
+
+  /* CARD 3 — product row */
+  .product-row { gap: 16px; width: 96%; }
+  .product-card { max-width: 240px; }
+
+  /* SHOP NAV */
+  nav.shop-nav { padding: 0 28px; }
+  .shop-section { padding: 40px 28px 80px; }
+  .filter-bar { padding: 0 28px; }
+
+  /* SHOP HERO */
+  .shop-hero { height: 480px; }
+  .shop-hero-text { padding: 0 40px; }
+
+  /* GRID */
+  .grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; }
+}
+
+/* ── Mobile (≤ 600px) ── */
+@media (max-width: 600px) {
+
+  /* ── LANDING ── */
+  nav.landing-nav {
+    padding: 18px 20px;
+  }
+  .nav-links { display: none; }
+  .nav-cart { display: none; }
+  .nav-logo { font-size: 26px; }
+
+  #view-landing { height: 600vh; }
+
+  .hero-title {
+    font-size: clamp(52px, 17vw, 100px);
+    white-space: normal;
+    text-align: center;
+    width: 90%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .hero-eyebrow {
+    font-size: 8px;
+    letter-spacing: 0.3em;
+    width: 90%;
+    text-align: center;
+    white-space: normal;
+  }
+  .hero-sub {
+    font-size: clamp(13px, 3.5vw, 17px);
+    white-space: normal;
+    width: 85%;
+    text-align: center;
+    top: 72%;
+  }
+
+  #shoe-hero {
+    width: clamp(260px, 88vw, 420px);
+    transform: translate(-50%, -38%) rotate(-8deg);
+  }
+
+  /* SCROLL HINT & SECTION NUM */
+  #scroll-hint { font-size: 8px; letter-spacing: 0.25em; bottom: 24px; }
+  #section-num { left: 20px; bottom: 28px; font-size: 9px; }
+
+  /* BTN DÉCOUVRIR */
+  #btn-decouvrir {
+    right: 20px; bottom: 28px;
+    padding: 12px 22px;
+    font-size: 8px;
+  }
+
+  /* CARD 1 */
+  #card-1 {
+    left: 5%; right: 5%;
+    top: 28%;
+    max-width: 100%;
+  }
+  #card-1 .big-num { font-size: clamp(72px, 22vw, 140px); }
+  #card-1 .headline { font-size: clamp(26px, 7vw, 44px); }
+  #card-1 .body { font-size: clamp(14px, 3.5vw, 17px); max-width: 100%; }
+
+  /* CARD 2 */
+  #card-2 {
+    right: auto; left: 5%; right: 5%;
+    top: auto; bottom: 12%;
+    transform: none;
+    text-align: left;
+    max-width: 100%;
+  }
+  #card-2 .product-name { font-size: clamp(32px, 10vw, 56px); }
+  #card-2 .product-desc { font-size: 13px; }
+
+  /* CARD 3 */
+  #card-3 { top: 8%; padding: 0 12px; }
+  #card-3 .collection-title { font-size: clamp(38px, 12vw, 72px); }
+  #card-3 .collection-sub { font-size: 13px; }
+  .product-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+    width: 92%;
+  }
+  .product-card {
+    max-width: 100%;
+    width: 100%;
+    flex-direction: row;
+    align-items: stretch;
+    border-radius: 16px;
+    padding: 0;
+  }
+  .pc-shoe {
+    width: 110px;
+    min-width: 110px;
+    height: 110px;
+    border-radius: 14px 0 0 14px;
+    flex-shrink: 0;
+  }
+  .pc-body { padding: 14px 16px; display: flex; flex-direction: column; justify-content: center; }
+  .pc-name { font-size: 18px; }
+  .pc-desc { font-size: 12px; }
+  .pc-arrow { margin-top: 8px; font-size: 8px; }
+  .pc-divider { margin: 6px 0; }
+  .product-card:hover { transform: translateY(-4px) scale(1.01); }
+
+  /* CARD 4 */
+  #card-4 { width: 92%; }
+  #card-4 .manifesto { font-size: clamp(40px, 13vw, 80px); }
+  #card-4 .mani-sub { font-size: clamp(14px, 3.5vw, 18px); margin-top: 14px; }
+
+  /* ── SHOP ── */
+  nav.shop-nav {
+    padding: 0 16px;
+    height: 58px;
+  }
+  .shop-nav-logo svg { width: 34px; }
+  .shop-nav-logo-text { font-size: 20px; }
+  .nav-back-btn { font-size: 10px; padding: 7px 14px; }
+
+  /* SHOP HERO */
+  .shop-hero { height: 360px; }
+  .shop-hero-text { padding: 0 20px; max-width: 100%; }
+  .shop-hero-name { font-size: clamp(36px, 10vw, 60px); margin-bottom: 12px; }
+  .shop-hero-desc { font-size: 13px; max-width: 280px; }
+  .shop-hero-eyebrow { font-size: 9px; margin-bottom: 10px; }
+  .hero-arrow { width: 38px; height: 38px; font-size: 14px; }
+  .hero-arrow.prev { left: 12px; }
+  .hero-arrow.next { right: 12px; }
+  .hero-dots { left: 20px; bottom: 20px; }
+  .hero-counter { top: 18px; right: 20px; }
+
+  /* FILTER BAR */
+  .filter-bar {
+    padding: 0 16px;
+    height: 52px;
+    gap: 8px;
+  }
+  .pill { font-size: 9px; padding: 6px 14px; }
+
+  /* GRID */
+  .shop-section { padding: 28px 16px 60px; }
+  .section-head h2 { font-size: 38px; }
+  .section-head { margin-bottom: 24px; }
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .card-img { height: 180px; border-radius: 14px; }
+  .card-img img { width: 82%; height: 82%; }
+  .card-name { font-size: 16px; }
+  .card-sub { font-size: 11px; }
+  .btn-voir { font-size: 9px; padding: 9px 14px; }
+
+  /* MODAL */
+  #modal-backdrop { align-items: flex-end; }
+  #product-modal {
+    width: 100%;
+    border-radius: 28px 28px 0 0;
+    max-height: 88vh;
+    transform: translateY(100%);
+  }
+  #modal-backdrop.open #product-modal { transform: translateY(0); }
+
+  /* Drag handle */
+  #product-modal::before {
+    content: '';
+    display: block;
+    width: 40px; height: 4px;
+    background: #cbd5e1;
+    border-radius: 2px;
+    margin: 14px auto 0;
+  }
+
+  .modal-header { padding: 12px 20px 0; }
+  .modal-img-wrap { margin: 12px 16px; height: 200px; }
+  .modal-body { padding: 0 20px 32px; }
+  .modal-name { font-size: 24px; }
+  .modal-price { font-size: 28px; }
+  .size-btn { width: 42px; height: 42px; font-size: 11px; }
+  .color-swatch { width: 30px; height: 30px; }
+}
+
+/* ── Très petit (≤ 380px) ── */
+@media (max-width: 380px) {
+  .hero-title { font-size: 48px; }
+  .grid { grid-template-columns: 1fr; }
+  .card-img { height: 220px; }
+  #card-3 .collection-title { font-size: 36px; }
+  .product-card { flex-direction: column; }
+  .pc-shoe { width: 100%; height: 130px; border-radius: 14px 14px 0 0; }
+}
