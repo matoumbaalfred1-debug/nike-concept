@@ -16,6 +16,161 @@
   <link rel="stylesheet" href="css/shop.css">
   <link rel="stylesheet" href="css/modal.css">
   <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- ══ LIGHT MODE OVERRIDE — Landing page éclairée ══ -->
+  <style>
+    /* ── Palette lumineuse ── */
+    :root {
+      --cream:     #f5f2ee;
+      --cream-mid: #ede8e1;
+      --ink:       #0d0d0d;
+      --ink-light: #3a3530;
+      --red:       #e63022;
+      --gold:      #c8a96e;
+      --white:     #ffffff;
+    }
+
+    /* ── Reset fond sombre ── */
+    body, #view-landing, #stage {
+      background: var(--cream) !important;
+    }
+
+    /* ── Fond principal animé ── */
+    #bg {
+      background-image:
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E"),
+        linear-gradient(160deg, #f9f6f2 0%, #ede8e0 100%) !important;
+      background-size: 180px, cover !important;
+    }
+
+    /* ── Vignette douce en bas ── */
+    #vignette {
+      background: linear-gradient(to bottom, transparent 60%, rgba(13,13,13,0.06) 100%) !important;
+    }
+
+    /* ── NAV ── */
+    .landing-nav { background: transparent !important; border-bottom: none !important; }
+    .nav-logo { color: var(--ink) !important; font-weight: 900 !important; }
+    .nav-logo .swoosh { color: var(--red) !important; }
+
+    /* ── Chaussure hero — ombre portée pour ressortir ── */
+    #shoe-wrap {
+      filter: drop-shadow(0 32px 72px rgba(13,13,13,0.25))
+              drop-shadow(0 8px 24px rgba(13,13,13,0.15)) !important;
+    }
+    #shoe-hero { mix-blend-mode: normal !important; filter: none !important; }
+
+    /* ── Hero title JUST DO IT. ── */
+    .hero-title, .hero-title span span {
+      color: var(--ink) !important;
+      text-shadow: none !important;
+      -webkit-text-fill-color: var(--ink) !important;
+    }
+    /* DO reste rouge */
+    .line:nth-child(2) span {
+      color: var(--red) !important;
+      -webkit-text-fill-color: var(--red) !important;
+    }
+    .hero-eyebrow, #hero-eyebrow {
+      color: var(--ink-light) !important;
+      opacity: 0.6 !important;
+    }
+
+    /* ── Card 1 ── */
+    #card-1 { color: var(--ink) !important; }
+    #card-1 .big-num {
+      color: transparent !important;
+      -webkit-text-stroke: 1.5px rgba(13,13,13,0.10) !important;
+    }
+    #card-1 .headline { color: var(--ink) !important; text-shadow: none !important; }
+    #card-1 .body { color: var(--ink-light) !important; }
+
+    /* ── Card 2 ── */
+    #card-2 { color: var(--ink) !important; }
+    #card-2 .product-label { color: var(--red) !important; opacity: 1 !important; letter-spacing: .2em !important; }
+    #card-2 .product-name { color: var(--ink) !important; text-shadow: none !important; }
+    #card-2 .product-desc { color: var(--ink-light) !important; }
+
+    /* ── Card 3 ── */
+    #card-3 .collection-title { color: var(--ink) !important; }
+    #card-3 .collection-title em { color: var(--red) !important; }
+    #card-3 .collection-sub { color: var(--ink-light) !important; }
+
+    /* Product cards blanches avec ombre */
+    .product-card {
+      background: var(--white) !important;
+      border: 1px solid rgba(13,13,13,0.07) !important;
+      box-shadow: 0 8px 32px rgba(13,13,13,0.1), 0 2px 8px rgba(13,13,13,0.05) !important;
+      border-radius: 20px !important;
+      overflow: hidden !important;
+      transition: transform .4s cubic-bezier(.16,1,.3,1), box-shadow .4s !important;
+    }
+    .product-card:hover {
+      transform: translateY(-8px) !important;
+      box-shadow: 0 28px 64px rgba(13,13,13,0.14), 0 4px 16px rgba(13,13,13,0.07) !important;
+    }
+    .pc-shoe {
+      background: var(--cream) !important;
+      padding: 1.5rem !important;
+    }
+    .pc-shoe img {
+      mix-blend-mode: normal !important;
+      filter: drop-shadow(0 8px 20px rgba(13,13,13,0.16)) !important;
+      border-radius: 10px !important;
+    }
+    .pc-tag { color: var(--red) !important; }
+    .pc-name { color: var(--ink) !important; }
+    .pc-divider { background: rgba(13,13,13,0.09) !important; }
+    .pc-desc { color: var(--ink-light) !important; }
+    .pc-arrow { color: var(--ink) !important; font-weight: 700 !important; }
+
+    /* ── Card 4 — Manifesto ── */
+    #card-4 .manifesto { color: var(--ink) !important; }
+    #card-4 .manifesto .ghost {
+      color: transparent !important;
+      -webkit-text-stroke: 2px rgba(13,13,13,0.12) !important;
+    }
+    #card-4 .manifesto .accent {
+      color: var(--red) !important;
+      -webkit-text-fill-color: var(--red) !important;
+    }
+    #card-4 .mani-sub { color: var(--ink-light) !important; }
+
+    /* ── UI overlays ── */
+    #scroll-hint {
+      color: var(--ink) !important;
+      border-color: rgba(13,13,13,0.18) !important;
+      background: rgba(255,255,255,0.75) !important;
+      backdrop-filter: blur(10px) !important;
+    }
+    #section-num { color: rgba(13,13,13,0.45) !important; }
+    #btn-decouvrir {
+      background: var(--ink) !important;
+      color: var(--white) !important;
+      border: none !important;
+      box-shadow: 0 8px 32px rgba(13,13,13,0.22) !important;
+      border-radius: 999px !important;
+      transition: all .35s cubic-bezier(.16,1,.3,1) !important;
+    }
+    #btn-decouvrir:hover {
+      background: var(--red) !important;
+      transform: translateY(-2px) !important;
+      box-shadow: 0 12px 40px rgba(230,48,34,0.35) !important;
+    }
+
+    /* ── Accent vertical rouge gauche ── */
+    #stage::before {
+      content: '';
+      position: fixed;
+      left: 0; top: 0; bottom: 0;
+      width: 3px;
+      background: linear-gradient(to bottom, transparent, var(--red) 30%, var(--red) 70%, transparent);
+      opacity: 0.45;
+      z-index: 5;
+      pointer-events: none;
+    }
+  </style>
+
 </head>
 <body>
 
@@ -330,10 +485,10 @@ function onScroll() {
   });
 
   const bg = document.getElementById('bg');
-  if (p < 0.30)      bg.style.background = '#080808';
-  else if (p < 0.52) bg.style.background = '#0c0808';
-  else if (p < 0.78) bg.style.background = '#090909';
-  else               bg.style.background = '#0a0404';
+  if (p < 0.30)      bg.style.background = '#f5f2ee';
+  else if (p < 0.52) bg.style.background = '#f0ece6';
+  else if (p < 0.78) bg.style.background = '#ede8e1';
+  else               bg.style.background = '#f5f2ee';
 
   cardRanges.forEach(([from, to], i) => {
     const el = document.getElementById(cards[i]);
